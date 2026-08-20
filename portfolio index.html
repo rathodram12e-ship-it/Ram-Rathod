@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ram Rathod Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -22,7 +23,7 @@
 
     <main>
         <section id="about">
-            <h2>About Me</h2>
+            <h2> About Me</h2>
             <figure>
                 <img src="ram.jpg" alt="ram rathod" width="200px" height="300px">
                 <figcaption>
@@ -40,18 +41,21 @@
 
             <h2>My Projects</h2>
 
-            <article>
 
-                <h3>Project One: Portfolio website</h3>
-                <p>A simple personal portfolio built with <strong>HTML & CSS.</strong></p>
-                <a href="https:/github.com/rathodram12e-ship" target="_blank">View on GitHub</a>
-            </article>
+            <div class="article">
+                <article>
 
-            <article>
-                <h3>Project Two: Todo App</h3>
-                <p>A todo list app built with <strong>JavaScript</strong></p>
-                <a href="https:/github.com/rathodram12e-ship" target="_blank">View on GitHub</a>
-            </article>
+                    <h4>Project One: Portfolio website</h4>
+                    <p>A simple personal portfolio built with <strong>HTML & CSS.</strong></p>
+                    <a href="https:/github.com/rathodram12e-ship" target="_blank">View on GitHub</a>
+                </article>
+
+                <article>
+                    <h4>Project Two: Todo App</h4>
+                    <p>A todo list app built with <strong>JavaScript</strong></p>
+                    <a href="https:/github.com/rathodram12e-ship" target="_blank">View on GitHub</a>
+                </article>
+            </div>
 
 
 
@@ -76,27 +80,44 @@
 
             <form>
                 <label for="name">Name:</label>
-                <input type="text" id="name" required>
+                <input type="text" id="name" placeholder="Enter your name" required>
 
 
                 <br><br>
 
 
                 <label for="email">Email:</label>
-                <input type="email" id="email" required>
+                <input type="email" id="email" placeholder="Enter your email" required>
 
 
                 <br><br>
 
 
                 <label for="message">Message:</label>
-                <br>
-                <textarea type="message" id="message" rows="5" cols="40"></textarea>
+        
+                <textarea type="message" id="message" placeholder="Write your message here..." rows="5" cols="40"></textarea>
                 <br><br>
-                <button type="submit">Submit message</button>
+                <button type="submit">Send message</button>
+
+
+            </form>
+            <hr>
+
+
+            <div>
+                <p> &COPY; 2026 Ram Rathod. All rights reserved.</p>
+
+                <ul>
+                    <a href="https:/linkedin.com/ramrathod">Linkedin</a>  <span></span>  <a href="https:/github.com/rathodram12e-ship-it"
+                    target="_blank">GitHub</a>
+
+                </ul>
+               
+            </div>
+
+
 
         </section>
-        </form>
 
 
 
@@ -107,40 +128,10 @@
 
 
     <footer>
-        <p> &COPY; 2026 Ram Rathod. All rights reserved.</p>
 
-        <div>
-            <a href="https:/linkedin.com/ramrathod">Linkedin</a> | <a href="https:/github.com/rathodram12e-ship-it" target="_blank">GitHub</a>
-        </div>
     </footer>
 
 
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
